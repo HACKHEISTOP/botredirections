@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BY HACKHEIST 🤩</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .btn-link {
+      display: inline-block;
+      width: 100%;
+      background-color: black;
+      color: white;
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      font-weight: 500;
+      text-align: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-link:hover {
+      background-color: #2d2d2d;
+      transform: translateY(-1px);
+    }
+
+    .btn-link:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-purple-950">
+
+  <script>
+    // Get token from URL or default
+    const urlParams = new URLSearchParams(window.location.search);
+    const token = urlParams.get("token") || "defaultToken";
+
+    // Bots
+    const BOT1 = {
+      url: `https://t.me/AK_HACKHEIST_BOT?start=${token}`,
+      name: "‼️ 𝗖𝗟𝗜𝗖𝗞 𝗠𝗘 ‼️",
+      img: "https://i.ibb.co/PV7wZVd/x.jpg"
+    };
+
+    const BOT2 = {
+      url: `https://t.me/VICTORY_CC_BOT?start=${token}`,
+      name: "‼️ 𝗖𝗟𝗜𝗖𝗞 𝗠𝗘 ‼️",
+      img: "https://i.ibb.co/PV7wZVd/x.jpg"
+    };
+    
+
+    // Randomly select a bot each refresh
+    const bots = [BOT1, BOT2];
+    const selectedBot = bots[Math.floor(Math.random() * bots.length)];
+  </script>
+
+  <!-- Header -->
+  <div class="bg-pink-900 shadow-sm">
+    <div class="container mx-auto px-0 py-0 flex justify-between items-center">
+    </div>
+    <div class="container mx-auto px-0 py-0 flex justify-between items-center">
+      <img src="https://i.ibb.co/PV7wZVd/x.jpg" alt="HACKHEIST IMAGE" class="w-20 h-auto">
+      <div class="container mx-auto px-5 py-0 flex justify-between items-center">
+        <p class="text-xl text-yellow-200 text-center">
+         😎 𝐁𝐡𝐨𝐭𝐢𝐤𝐕𝐢𝐠𝐲𝐚𝐧 𝐖𝐚𝐥𝐚 😎
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-5 py-4 flex justify-between items-center">
+    <p class="text-xl text--800 text-center">
+      <marquee behavior="scroll" direction="left" scrollamount="10" loop="100">
+        <b>💥 𝗪𝗘𝗟𝗖𝗢𝗠𝗘 𝗙𝗥𝗜𝗘𝗡𝗗𝗦 🤩</b>
+      </marquee>
+    </p>
+  </div>
+
+  <!-- Card -->
+  <div class="bg-red-200 rounded-xl shadow-md p-6">
+    <div class="flex justify-between items-center mb-4">
+      <div>
+        <div class="flex items-center mb-2">
+          <i class="fas fa-fire text-orange-500 mr-2"></i>
+          <h2 class="text-xl font-bold">𝗢𝗣𝗠𝗔𝗦𝗧𝗘𝗥𝗦 🌟</h2>
+        </div>
+        <h3 class="text-pink-1000 text-sm">𝐂𝐥𝐢𝐜𝐤 𝐨𝐧 𝐁𝐮𝐭𝐭𝐨𝐧 𝐀𝐧𝐝 𝐆𝐞𝐭 𝐲𝐨𝐮𝐫 𝐑𝐞𝐪𝐮𝐞𝐬𝐭 𝐌𝐚𝐭𝐞𝐫𝐢𝐚𝐥.</h3>
+      </div>
+      <img src="https://i.ibb.co/MkVP7fmW/x.jpg" alt="HACKHEIST" class="w-16 h-16 rounded-full">
+    </div>
+    <hr class="my-4">
+
+    <!-- Single Button (random bot) -->
+    <a id="botButton" href="#" class="btn-link" style="display: flex; align-items: center; gap: 10px;">
+      <img id="botImg" src="" alt="Logo" class="w-10 h-10 rounded-full">
+      <h2 id="botName" class="text-xl font-bold"></h2>
+    </a>
+  </div>
+
+  <footer class="via-gray-900 to-black text-white py-10 mt-12 rounded-xl">
+    <div class="border-pink-900 text-center text-yellow-400 text-sm">
+      <p>© 2025 <span class="font-semibold text-teal-400">𝗕𝗛𝗢𝗧𝗜𝗞𝗩𝗜𝗚𝗬𝗔𝗡 𝗪𝗔𝗟𝗔🧿</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Insert selected bot data into button -->
+  <script>
+    document.getElementById("botButton").href = selectedBot.url;
+    document.getElementById("botImg").src = selectedBot.img;
+    document.getElementById("botName").textContent = selectedBot.name;
+  </script>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
